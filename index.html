@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#002b3c" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="description" content="Seeneen — منظومة متكاملة لمعالجة النفايات وتحويلها إلى طاقة خضراء ومنتجات صناعية ذات قيمة اقتصادية." />
+  <meta name="author" content="Seeneen · Green Energy" />
+  <meta property="og:title" content="Seeneen | Green Energy — منظومة معالجة النفايات المتكاملة" />
+  <meta property="og:description" content="من المخلفات... للاستدامة. تحويل التحديات البيئية إلى طاقة خضراء ومنتجات ذات قيمة اقتصادية عالية." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_SA" />
+
+  <title>Seeneen | Green Energy — منظومة معالجة النفايات</title>
+
+  <!-- No external fonts / no external CSS = instant first paint. System fonts render Arabic natively. -->
+
+  <!-- Inline SVG favicon (Seeneen ring mark) -->
+  <link
+    rel="icon"
+    href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%237BBF5E'/><stop offset='.5' stop-color='%23009f45'/><stop offset='1' stop-color='%23208EB3'/></linearGradient></defs><rect rx='14' width='64' height='64' fill='%23002b3c'/><circle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='5'/><path d='M18 32a14 14 0 0 1 14-14' fill='none' stroke='%237BBF5E' stroke-width='3' stroke-linecap='round'/></svg>"
+  />
+
+  <!-- Critical inline CSS — paints first screen before external CSS loads -->
+  <style>:root{--blue-deep:#002b3c;--blue:#033a50;--blue-2:#054a63;--blue-light:#208EB3;--green:#009f45;--green-light:#7BBF5E;--orange:#FA7F2D;--yellow:#FEC824;--ink:#061a22;--bg:#001820;--surface:rgba(255,255,255,.04);--surface-2:rgba(255,255,255,.07);--border:rgba(255,255,255,.08);--border-2:rgba(255,255,255,.14);--text:#eef4f6;--text-dim:#b6c6ce;--text-mute:#7e949e;--ease:cubic-bezier(.2,.8,.2,1);--r:14px;--r-lg:22px;--nav-h:64px}*{box-sizing:border-box}html,body{margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,"Noto Sans Arabic","Tahoma",sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.65;font-weight:400;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(1000px 600px at 90% -10%,rgba(0,159,69,.18),transparent 60%),radial-gradient(900px 500px at 0% 100%,rgba(32,142,179,.14),transparent 60%),linear-gradient(180deg,#001018 0%,#001820 40%,#002b3c 100%)}body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(circle at 50% 30%,#000 40%,transparent 75%)}.nav{position:fixed;top:10px;inset-inline:10px;z-index:50;border-radius:18px;background:rgba(3,58,80,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--border);box-shadow:0 8px 30px rgba(0,0,0,.35)}.nav-inner{display:flex;align-items:center;gap:16px;padding:10px 16px;max-width:1280px;margin:0 auto}.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;letter-spacing:.5px}.brand-mark{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:transparent}.brand-mark svg{width:34px;height:34px;display:block}.brand-text{font-weight:700;font-size:1.05rem;display:flex;flex-direction:column;line-height:1.05}.brand-text em{font-style:normal;font-size:.62rem;font-weight:500;color:var(--green-light);letter-spacing:.5px}.nav-links{display:flex;gap:4px;flex:1;justify-content:center;flex-wrap:wrap}.nav-links a{color:var(--text-dim);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:.9rem;transition:all .25s var(--ease);white-space:nowrap}.nav-links a:hover{background:var(--surface);color:var(--text)}.nav-links a.active{background:linear-gradient(135deg,rgba(0,159,69,.28),rgba(32,142,179,.28));color:#fff;box-shadow:inset 0 0 0 1px rgba(0,159,69,.35)}.nav-cta{display:inline-flex;align-items:center;gap:6px;background:var(--green);color:#fff;border:none;padding:9px 14px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;transition:all .25s var(--ease)}.nav-cta:hover{filter:brightness(1.1);transform:translateY(-1px)}.menu-btn{display:none;background:transparent;border:1px solid var(--border);color:var(--text);width:40px;height:40px;border-radius:10px;cursor:pointer}.menu-btn svg{width:20px;height:20px;fill:currentColor}.progress-bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none}.progress-bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--blue-light));transition:width .1s linear}@media (max-width:1180px){.menu-btn{display:inline-grid;place-items:center}.nav-links{position:absolute;top:calc(100% + 8px);inset-inline:0;flex-direction:column;background:rgba(3,58,80,.96);backdrop-filter:blur(16px);border:1px solid var(--border);border-radius:16px;padding:0 10px;max-height:0;overflow:hidden;transition:max-height .4s var(--ease);gap:2px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}.nav-links a{padding:11px 14px;font-size:.95rem}.nav-links.open{max-height:min(70vh,640px);padding:10px;overflow-y:auto}}@media (min-width:1181px){.nav-links a{font-size:.82rem;padding:7px 9px}}@media (max-width:560px){.nav{top:8px;inset-inline:8px;border-radius:14px}.brand-mark{width:28px;height:28px}.brand-mark svg{width:28px;height:28px}}</style>
+
+  <!-- Main CSS -->
+  <style>.container{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}.container.narrow{max-width:860px}.container.center{text-align:center}.section{position:relative;padding:clamp(90px,12vw,150px) 0 clamp(70px,10vw,130px);overflow:hidden;content-visibility:auto;contain-intrinsic-size:1px 800px}.hero{content-visibility:visible;contain-intrinsic-size:auto}.section + .section{border-top:1px solid var(--border)}.section::before{content:"";position:absolute;top:0;inset-inline:0;height:1px;background:linear-gradient(90deg,transparent,var(--green),transparent);opacity:.5}.accent-bluelight{--acc:var(--blue-light)}.accent-orange{--acc:var(--orange)}.accent-yellow{--acc:var(--yellow)}.accent-greenlight{--acc:var(--green-light)}.accent-blue{--acc:var(--blue-light)}.accent-green{--acc:var(--green)}.section[class*="accent-"]::before{background:linear-gradient(90deg,transparent,var(--acc,var(--green)),transparent);opacity:.65}.section[class*="accent-"]::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(900px 400px at 80% -10%,color-mix(in srgb,var(--acc) 20%,transparent),transparent 60%)}h1,h2,h3,h4{font-weight:700;line-height:1.25;margin:0 0 .5em}p{margin:0 0 1em;color:var(--text-dim)}.muted{color:var(--text-mute)}.small{font-size:.85rem}.grad-txt{background:linear-gradient(120deg,var(--green),var(--green-light),var(--blue-light));-webkit-background-clip:text;background-clip:text;color:transparent}.btn{display:inline-flex;align-items:center;gap:8px;justify-content:center;padding:12px 22px;border-radius:12px;font:inherit;font-weight:600;text-decoration:none;color:#fff;cursor:pointer;border:1px solid transparent;transition:transform .2s var(--ease),box-shadow .2s var(--ease),filter .2s var(--ease)}.btn.block{width:100%;max-width:340px}.btn-primary{background:linear-gradient(135deg,var(--green),#00b550);box-shadow:0 10px 30px rgba(0,159,69,.35)}.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn-ghost{background:transparent;border-color:var(--border-2);color:var(--text)}.btn-ghost:hover{background:var(--surface);border-color:var(--green);color:#fff}.btn-whatsapp{background:#25D366;color:#fff}.btn-whatsapp:hover{transform:translateY(-2px);filter:brightness(1.08)}.hero{padding-top:clamp(120px,16vw,170px);padding-bottom:clamp(80px,10vw,130px)}.hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none}.hero-bg .ring{position:absolute;opacity:.6;filter:blur(.3px)}.hero-bg .ring-1{top:-10%;inset-inline-start:-10%;width:min(70vw,680px)}.hero-bg .ring-2{bottom:-20%;inset-inline-end:-5%;width:min(55vw,480px)}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}.hero-copy .eyebrow{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;background:var(--surface);border:1px solid var(--border);border-radius:999px;font-size:.8rem;color:var(--text-dim);margin-bottom:20px}.hero-copy .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(0,159,69,.22);animation:pulse 2.2s var(--ease) infinite}.title{font-size:clamp(2.1rem,5.4vw,4rem);letter-spacing:-.01em;margin-bottom:10px}.tagline{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--green-light);font-weight:600;margin:0 0 18px}.lead{font-size:clamp(1rem,1.4vw,1.08rem);color:var(--text-dim);max-width:56ch;margin:0 auto 28px}.hero-copy .lead{margin-inline:0}.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:560px}.kpi{padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:14px;text-align:center}.kpi b{display:block;font-size:clamp(1.3rem,2.2vw,1.8rem);color:#fff;font-weight:700;line-height:1;margin-bottom:6px}.kpi span{font-size:.78rem;color:var(--text-dim)}.hero-visual{display:grid;place-items:center;min-height:360px}.orbit{position:relative;width:min(360px,80vw);aspect-ratio:1;border-radius:50%}.orbit-ring{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(255,255,255,.18)}.orbit-ring::before,.orbit-ring::after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(0,159,69,.3);animation:rot 22s linear infinite}.orbit-ring::after{inset:24%;border-color:rgba(32,142,179,.3);animation-duration:16s;animation-direction:reverse}.orbit-core{position:absolute;inset:36%;display:grid;place-items:center;background:radial-gradient(circle,var(--blue) 0%,var(--blue-deep) 70%);border:1px solid rgba(0,159,69,.45);border-radius:50%;box-shadow:0 0 40px rgba(0,159,69,.35),inset 0 0 20px rgba(0,0,0,.5);text-align:center;padding:10px}.orbit-core svg{width:44%;height:auto;margin-bottom:4px}.orbit-core span{font-size:.72rem;color:var(--text-dim);font-weight:600}.orbit-node{position:absolute;width:44px;height:44px;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--border-2);border-radius:50%;font-size:1.1rem;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .35s var(--ease),background .35s var(--ease)}.orbit-node:hover{transform:scale(1.15);background:var(--green);border-color:var(--green)}.orbit .n1{top:-4%;left:50%;transform:translateX(-50%)}.orbit .n2{top:22%;right:-4%}.orbit .n3{bottom:22%;right:-4%}.orbit .n4{bottom:-4%;left:50%;transform:translateX(-50%)}.orbit .n5{bottom:22%;left:-4%}.orbit .n6{top:22%;left:-4%}.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;color:var(--text-mute);font-size:.8rem;text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--border);animation:float 2.8s var(--ease) infinite}.s-head{text-align:center;margin-bottom:clamp(40px,6vw,72px)}.s-head h2{font-size:clamp(1.6rem,3.3vw,2.4rem);display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center}.s-ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--acc,var(--green)) 16%,transparent);color:var(--acc,var(--green));border:1px solid color-mix(in srgb,var(--acc,var(--green)) 30%,transparent)}.s-ico svg{width:22px;height:22px}.s-badge{display:inline-block;padding:6px 14px;background:var(--surface);border:1px solid var(--border);border-radius:999px;font-size:.78rem;color:var(--text-dim);margin-bottom:14px}.io-grid{display:grid;grid-template-columns:1fr 300px 1fr;gap:20px;align-items:stretch}.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);padding:clamp(18px,2vw,26px);position:relative;overflow:hidden;transition:transform .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease)}.card:hover{border-color:color-mix(in srgb,var(--acc,var(--green)) 40%,var(--border));background:var(--surface-2)}.io-title{display:flex;align-items:center;gap:10px;font-size:1.05rem;color:#fff;margin-bottom:14px}.io-arr{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:8px;background:color-mix(in srgb,var(--acc,var(--green)) 18%,transparent);color:var(--acc,var(--green));position:relative}.io-arr::before{content:"";width:10px;height:10px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg) translate(-1px,1px)}.io-arr.in::before{transform:rotate(225deg) translate(-1px,1px)}.tick-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}.tick-list li{position:relative;padding-inline-start:22px;color:var(--text)}.tick-list li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--acc,var(--green));box-shadow:0 0 0 3px color-mix(in srgb,var(--acc,var(--green)) 25%,transparent)}.note{margin-top:18px;padding-top:14px;border-top:1px dashed var(--border);font-size:.85rem;color:var(--text-dim)}.note b{color:#fff}.proc{display:grid;place-items:center;text-align:center;gap:10px;min-height:260px}.proc b{font-size:1.05rem}.spinner{position:relative;width:96px;height:96px}.spinner span{position:absolute;inset:0;border:2px solid transparent;border-top-color:var(--acc,var(--green));border-radius:50%;animation:rot 2.4s linear infinite}.spinner span:nth-child(2){inset:8px;border-top-color:var(--blue-light);animation-duration:3.4s;animation-direction:reverse}.spinner span:nth-child(3){inset:16px;border-top-color:var(--green-light);animation-duration:1.8s}.flame,.flask{font-size:clamp(2.2rem,4vw,3rem);line-height:1}.bars{display:grid;gap:14px}.bar{display:grid;grid-template-columns:1fr 40px;grid-template-rows:auto auto;align-items:center;gap:6px 10px}.bar .l{grid-column:1;font-size:.88rem;color:var(--text-dim)}.bar .v{grid-column:2;grid-row:1;text-align:center;font-size:.78rem;color:var(--text-dim);white-space:nowrap;justify-self:end}.bar .t{grid-column:1 / -1;grid-row:2;height:8px;border-radius:999px;background:var(--c,var(--green));width:0;transition:width 1.2s var(--ease);box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);position:relative}.bar .t::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);animation:shine 3s linear infinite}.cycle{margin-top:28px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:16px;background:rgba(0,0,0,.2);border:1px solid var(--border);border-radius:var(--r)}.cy{display:grid;gap:2px;text-align:center}.cy .d{font-size:1rem;line-height:1}.cy b{font-size:.95rem;color:#fff}.cy em{font-style:normal;font-size:.72rem;color:var(--text-mute)}.finance{margin-top:40px;border-top:1px solid var(--border);padding-top:40px}.fin-title{text-align:center;margin-bottom:28px;color:var(--acc,var(--orange));font-size:1.25rem}.fin-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-bottom:26px}.fin-card{position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--r);padding:20px 20px 20px 22px;overflow:hidden}.fin-card::before{content:"";position:absolute;inset-inline-end:0;top:0;bottom:0;width:4px;border-radius:4px 0 0 4px}.fin-card.acc-green::before{background:var(--green)}.fin-card.acc-blue::before{background:var(--blue-light)}.fin-card.acc-yellow::before{background:var(--yellow)}.fin-card span{font-size:.85rem;color:var(--text-dim);display:block;margin-bottom:6px}.fin-card strong{font-size:1.4rem;color:#fff;font-weight:700;display:block;margin-bottom:8px}.fin-card strong em{font-size:.85rem;font-style:normal;color:var(--text-dim);font-weight:500}.fin-card .mini{list-style:none;padding:0;margin:8px 0 0;font-size:.78rem;color:var(--text-mute);display:grid;gap:3px}.adv{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;color:var(--text)}.adv>div{padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:10px;font-size:.9rem}.conclusion-title{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:14px}.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:34px}.pillar{padding:22px 20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);text-align:center;transition:transform .3s var(--ease),border-color .3s var(--ease)}.pillar:hover{transform:translateY(-3px);border-color:var(--green)}.p-ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;margin:0 auto 14px;font-size:1.4rem;font-weight:700}.pillar h3{margin-bottom:6px;font-size:1.05rem}.pillar p{font-size:.9rem;margin:0;color:var(--text-dim)}.contact-box{padding:clamp(28px,4vw,46px);background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);text-align:center}.brand.big{display:inline-flex;align-items:center;gap:12px;margin-bottom:18px}.contact-list{display:grid;gap:10px;margin:24px auto;max-width:380px}.contact-row{display:flex;align-items:center;justify-content:center;gap:10px;padding:12px 18px;background:rgba(0,0,0,.2);border:1px solid var(--border);border-radius:12px;color:var(--text);text-decoration:none;transition:all .2s var(--ease)}.contact-row:hover{border-color:var(--green);background:rgba(0,159,69,.08)}.cta-stack{display:grid;gap:10px;justify-items:center;margin-top:20px}.footer{margin-top:48px;text-align:center;color:var(--text-mute);font-size:.82rem}.fab{position:fixed;bottom:20px;inset-inline-start:20px;z-index:40;display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--green),#00b550);color:#fff;border:none;padding:12px 18px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 12px 30px rgba(0,159,69,.45);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}.fab:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 16px 40px rgba(0,159,69,.55)}.modal[hidden]{display:none !important}.modal{position:fixed;inset:0;background:rgba(0,12,18,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:70;display:grid;place-items:center;padding:18px;opacity:0;transition:opacity .25s var(--ease)}.modal[data-open="true"]{opacity:1}.modal-card{background:linear-gradient(180deg,var(--blue),var(--blue-deep));border:1px solid var(--border-2);border-radius:20px;padding:28px;max-width:520px;width:100%;max-height:calc(100dvh - 32px);overflow:auto;position:relative;transform:translateY(12px) scale(.98);transition:transform .3s var(--ease)}.modal[data-open="true"] .modal-card{transform:none}.modal-close{position:absolute;top:10px;inset-inline-start:10px;background:var(--surface);border:1px solid var(--border);color:#fff;width:36px;height:36px;border-radius:10px;cursor:pointer;font-size:1.3rem;line-height:1}.modal-head{text-align:center;margin-bottom:20px}.modal-ico{font-size:2rem;margin-bottom:6px}.modal-head h2{font-size:1.35rem;margin-bottom:4px}.form{display:grid;gap:14px}.f{display:grid;gap:6px}.f>span{font-size:.85rem;color:var(--text-dim);font-weight:500}.f input,.f textarea{background:rgba(0,0,0,.25);border:1px solid var(--border);color:#fff;border-radius:10px;padding:11px 14px;font:inherit;outline:none;transition:border-color .2s var(--ease),background .2s var(--ease)}.f input:focus,.f textarea:focus{border-color:var(--green);background:rgba(0,159,69,.08)}.f textarea{resize:vertical;min-height:72px}.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:var(--surface);border:1px solid var(--border);border-radius:999px;cursor:pointer;font-size:.85rem;transition:all .2s var(--ease)}.chip input{accent-color:var(--green)}.chip:has(input:checked){background:rgba(0,159,69,.18);border-color:var(--green);color:#fff}@keyframes pulse{0%,100%{box-shadow:0 0 0 4px rgba(0,159,69,.22)}50%{box-shadow:0 0 0 8px rgba(0,159,69,0)}}@keyframes rot{to{transform:rotate(360deg)}}@keyframes float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-4px)}}@keyframes shine{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}.reveal.in{opacity:1;transform:none}@media (max-width:1024px){.io-grid{grid-template-columns:1fr 240px 1fr}}@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-visual{order:-1}.orbit{width:min(300px,75vw)}.io-grid{grid-template-columns:1fr}.cycle{grid-template-columns:repeat(2,1fr)}.adv{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi b{font-size:1.2rem}.kpi span{font-size:.72rem}}@media (max-width:560px){.section{padding:72px 0 56px}.title{font-size:1.95rem;line-height:1.2}.tagline{font-size:1rem}.lead{font-size:.95rem}.btn{padding:11px 18px;font-size:.95rem;width:100%;max-width:100%}.btn.block{max-width:100%}.cta-row{flex-direction:column}.cta-row .btn{width:100%}.kpis{grid-template-columns:1fr 1fr 1fr;gap:8px}.kpi{padding:10px 8px}.kpi b{font-size:1.05rem}.kpi span{font-size:.68rem;line-height:1.3}.s-head h2{font-size:1.25rem;gap:8px}.s-ico{width:36px;height:36px}.s-ico svg{width:18px;height:18px}.s-badge{font-size:.72rem;padding:5px 10px}.fin-card strong{font-size:1.15rem}.fin-title{font-size:1.1rem}.adv>div{font-size:.85rem;padding:9px 12px}.cycle{grid-template-columns:repeat(2,1fr);padding:12px;gap:8px}.io-grid{gap:14px}.card{padding:16px}.proc{min-height:180px}.spinner{width:72px;height:72px}.spinner span:nth-child(2){inset:6px}.spinner span:nth-child(3){inset:12px}.bars{gap:10px}.bar .l{font-size:.82rem}.bar .v{font-size:.72rem}.tick-list li{font-size:.92rem}.fab span{display:none}.fab{padding:14px;bottom:14px;inset-inline-start:14px}.nav-inner{padding:8px 12px;gap:8px}.brand-text{display:none}.nav-cta{padding:7px 10px}.nav-cta span{display:none}.modal{padding:12px}.modal-card{padding:22px 18px;border-radius:16px}.modal-head h2{font-size:1.15rem}.modal-head .muted{font-size:.82rem}.chips{gap:6px}.chip{font-size:.78rem;padding:7px 10px}.contact-box{padding:22px 18px}.brand.big{flex-direction:column;gap:10px !important;text-align:center}.brand.big .brand-text{align-items:center !important;font-size:1.2rem !important}.brand.big .brand-mark{width:52px !important;height:52px !important}.brand.big .brand-mark svg{width:52px !important;height:52px !important}.contact-row{padding:11px 14px;font-size:.9rem}.contact-row svg{flex-shrink:0}.pillars{grid-template-columns:1fr;gap:12px;margin-top:24px}.pillar{padding:18px 16px}.conclusion-title{font-size:1.45rem}}@media (max-width:420px){.section{padding:64px 0 48px}.title{font-size:1.7rem}.hero{padding-top:clamp(92px,24vw,120px)}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi b{font-size:.95rem}.kpi span{font-size:.62rem}.orbit{width:min(260px,78vw)}.s-head h2{font-size:1.15rem;flex-direction:column}.s-head{margin-bottom:28px}.nav-inner{gap:6px;padding:6px 10px}.nav-cta{padding:6px 9px;border-radius:8px}.menu-btn{width:36px;height:36px}.scroll-cue{bottom:12px;font-size:.72rem;padding:6px 10px}.fin-card{padding:16px 16px 16px 18px}.fin-card::before{width:3px}.eyebrow{font-size:.72rem !important;padding:6px 10px !important}.modal-card{padding:18px 14px}.chips{gap:5px}.chip{font-size:.74rem;padding:6px 9px}}@media (max-width:360px){.container{padding:0 14px}.title{font-size:1.55rem}.kpis{grid-template-columns:1fr 1fr}.kpis .kpi:nth-child(3){grid-column:1 / -1}.s-head h2{font-size:1.05rem}.btn{padding:10px 14px;font-size:.9rem}}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}.reveal{opacity:1;transform:none}}@media print{.nav,.fab,.modal,.hero-bg,.orbit,.scroll-cue{display:none !important}body::before,body::after{display:none}body{background:#fff;color:#000}.section{page-break-inside:avoid;padding:20px 0}.card,.waste,.pillar,.fin-card{background:#fff;border-color:#ccc;color:#000}}</style>
+</head>
+<body>
+
+  <!-- Progress -->
+  <div class="progress-bar" aria-hidden="true"><i id="pb"></i></div>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" aria-label="Seeneen — Green Energy">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <defs>
+              <linearGradient id="sRing" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#7BBF5E"/>
+                <stop offset=".55" stop-color="#009f45"/>
+                <stop offset="1" stop-color="#208EB3"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="26" fill="none" stroke="url(#sRing)" stroke-width="6"/>
+            <path d="M20 32a12 12 0 0 1 12-12" fill="none" stroke="#7BBF5E" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="32" cy="32" r="4" fill="#009f45"/>
+          </svg>
+        </span>
+        <span class="brand-text">Seeneen<em>Green Energy.</em></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#hero" class="active" data-target="hero">الرئيسية</a>
+        <a href="#medical" data-target="medical">طبية</a>
+        <a href="#tires" data-target="tires">إطارات</a>
+        <a href="#oils" data-target="oils">زيوت عطرية</a>
+        <a href="#agri" data-target="agri">النخيل</a>
+        <a href="#slaughter" data-target="slaughter">المسالخ</a>
+        <a href="#ewaste" data-target="ewaste">إلكترونيات</a>
+        <a href="#specialized" data-target="specialized">تطبيقات حرارية</a>
+        <a href="#wood" data-target="wood">خشب</a>
+        <a href="#plastic" data-target="plastic">بلاستيك</a>
+        <a href="#olive" data-target="olive">تفل الزيتون</a>
+        <a href="#construction" data-target="construction">إنشائية</a>
+        <a href="#leather" data-target="leather">جلود</a>
+        <a href="#food" data-target="food">غذائية</a>
+      </div>
+      <a href="https://wa.me/966599343529" target="_blank" rel="noopener" class="nav-cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.41 1.26 4.84L2 22l5.3-1.39A9.9 9.9 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Zm5.2 14.22c-.22.61-1.28 1.17-1.77 1.22-.45.05-1 .07-1.62-.1a11.5 11.5 0 0 1-1.6-.6 11.7 11.7 0 0 1-4.52-4 5.1 5.1 0 0 1-1.08-2.75c0-1.32 1.04-1.97 1.4-2.24.2-.14.43-.18.58-.18h.5c.17 0 .4 0 .62.47.22.48.76 1.66.83 1.78.07.12.12.27.02.44-.1.17-.15.27-.3.42-.15.15-.3.33-.44.44-.15.12-.3.25-.13.5.17.24.77 1.27 1.65 2.05 1.14 1 2.1 1.32 2.37 1.47.27.15.43.12.58-.07.15-.2.67-.78.85-1.05.17-.27.35-.22.58-.13.22.1 1.43.68 1.68.8.25.12.42.17.48.27.07.1.07.6-.15 1.22Z"/></svg>
+        <span>تواصل عبر واتساب</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+      <div class="hero-bg" aria-hidden="true">
+        <svg class="ring ring-1" viewBox="0 0 600 600"><defs><linearGradient id="rg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#009f45" stop-opacity=".8"/><stop offset="1" stop-color="#208EB3" stop-opacity=".2"/></linearGradient></defs><circle cx="300" cy="300" r="260" fill="none" stroke="url(#rg1)" stroke-width="2" stroke-dasharray="4 14"/><circle cx="300" cy="300" r="200" fill="none" stroke="url(#rg1)" stroke-width="1"/></svg>
+        <svg class="ring ring-2" viewBox="0 0 400 400"><circle cx="200" cy="200" r="180" fill="none" stroke="#7BBF5E" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 10"/></svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span>Seeneen · Green Energy · 2026</span>
+          </div>
+          <h1 class="title">
+            <span class="grad-txt">منظومة متكاملة</span>
+            <br/>لمعالجة النفايات
+          </h1>
+          <p class="tagline">من المخلفات... إلى الاستدامة.</p>
+          <p class="lead">
+            تحويل التحديات البيئية إلى منتجات ذات قيمة اقتصادية عالية
+            بتقنيات خاصة متقدمة، بما يتوافق مع مستهدفات رؤية المملكة 2030.
+          </p>
+          <div class="cta-row">
+            <a href="https://wa.me/966599343529" target="_blank" rel="noopener" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.41 1.26 4.84L2 22l5.3-1.39A9.9 9.9 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Z"/></svg>
+              تواصل عبر واتساب
+            </a>
+            <a href="#medical" class="btn btn-ghost">استعراض الوحدات</a>
+          </div>
+
+          <div class="kpis">
+            <div class="kpi"><b data-count="7">0</b><span>وحدات متخصصة</span></div>
+            <div class="kpi"><b data-count="150">0</b><span>طن/شهر — الإطارات</span></div>
+            <div class="kpi"><b data-count="0">0</b><span>% انبعاثات — نظام مغلق</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orbit">
+            <div class="orbit-core">
+              <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="18" fill="none" stroke="#009f45" stroke-width="3"/><circle cx="32" cy="32" r="6" fill="#009f45"/></svg>
+              <span>الاقتصاد الدائري</span>
+            </div>
+            <div class="orbit-ring"></div>
+            <span class="orbit-node n1" title="طبية">🏥</span>
+            <span class="orbit-node n2" title="إطارات">🛞</span>
+            <span class="orbit-node n3" title="زيوت">🌿</span>
+            <span class="orbit-node n4" title="نخيل">🌴</span>
+            <span class="orbit-node n5" title="مسالخ">🥩</span>
+            <span class="orbit-node n6" title="إلكترونيات">💻</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#medical" class="scroll-cue" aria-hidden="true">
+        <span>تصفح للأسفل</span>
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 16l-6-6h12z"/></svg>
+      </a>
+    </section>
+
+    <!-- MEDICAL -->
+    <section id="medical" class="section accent-bluelight">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">سعة 50 لتر · معالجة داخلية</span>
+          <h2><i class="s-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-7 14h-2v-3H7v-2h3V9h2v3h3v2h-3v3Z"/></svg>
+          </i>وحدة النفايات الطبية والصحية</h2>
+        </header>
+
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>مخلفات المستشفيات</li>
+              <li>الإبر والأدوات المعدنية</li>
+              <li>مخلفات العزل الطبي</li>
+              <li>الفوط وحفاضات الأطفال</li>
+            </ul>
+            <div class="note"><b>أبعاد الجهاز:</b> 60 × 100 × 100 سم</div>
+          </article>
+
+          <article class="card proc">
+            <div class="spinner"><span></span><span></span><span></span></div>
+            <b>تعقيم وحرارة</b>
+            <p class="muted small"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:-2px;color:var(--yellow)"><path d="M13 2 3 14h7v8l10-12h-7V2Z"/></svg> استهلاك طاقة منخفض جداً</p>
+          </article>
+
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">كربون / فحم صناعي</span><i class="t" data-w="45" style="--c:#5a6b74"></i><span class="v">45%</span></div>
+              <div class="bar"><span class="l">زيت صناعي</span><i class="t" data-w="25" style="--c:var(--blue-light)"></i><span class="v">25%</span></div>
+              <div class="bar"><span class="l">غاز صناعي</span><i class="t" data-w="20" style="--c:#7e949e"></i><span class="v">20%</span></div>
+              <div class="bar"><span class="l">معادن معقمة</span><i class="t" data-w="10" style="--c:#b6c6ce"></i><span class="v">10%</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cycle reveal">
+          <div class="cy"><span class="d" style="color:var(--blue-light)">●</span><b>12 ساعة</b><em>تشغيل</em></div>
+          <div class="cy"><span class="d" style="color:var(--blue-light)">●</span><b>6 ساعات</b><em>تبريد</em></div>
+          <div class="cy"><span class="d" style="color:var(--orange)">●</span><b>3 ساعات</b><em>تفريغ</em></div>
+          <div class="cy"><span class="d" style="color:var(--green-light)">●</span><b>3 ساعات</b><em>تعبئة</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIRES -->
+    <section id="tires" class="section accent-orange">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">سعة 150 طن/شهرياً · دورة 5 طن</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm0 4a6 6 0 1 1-6 6 6 6 0 0 1 6-6Zm0 2a4 4 0 1 0 4 4 4 4 0 0 0-4-4Z"/></svg></i>وحدة معالجة الإطارات والمطاط</h2>
+        </header>
+
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>إطارات السيارات والشاحنات</li>
+              <li>إطارات الدراجات</li>
+              <li>الأحزمة والسيور المطاطية</li>
+              <li>المطاط الصناعي التالف</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>تحلل حراري</b>
+            <p class="muted small">نظام مغلق — بدون انبعاثات</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات (شهرياً)</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">زيت صناعي (60 طن)</span><i class="t" data-w="40" style="--c:var(--orange)"></i><span class="v">40%</span></div>
+              <div class="bar"><span class="l">كربون أسود (52.5 طن)</span><i class="t" data-w="35" style="--c:#111;border:1px solid rgba(255,255,255,.25)"></i><span class="v">35%</span></div>
+              <div class="bar"><span class="l">أسلاك فولاذية (22.5 طن)</span><i class="t" data-w="15" style="--c:#b0bec5"></i><span class="v">15%</span></div>
+              <div class="bar"><span class="l">غاز صناعي (15 طن)</span><i class="t" data-w="10" style="--c:#cfd8dc"></i><span class="v">10%</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="finance reveal">
+          <h3 class="fin-title">الجدوى الاقتصادية والمالية</h3>
+          <div class="fin-grid">
+            <div class="fin-card acc-green">
+              <span>الإيرادات الشهرية</span>
+              <strong>273,750 <em>ريال</em></strong>
+              <ul class="mini">
+                <li>الكربون: 131,250</li>
+                <li>المعادن: 112,500</li>
+                <li>الزيت: 30,000</li>
+              </ul>
+            </div>
+            <div class="fin-card acc-blue">
+              <span>صافي الربح الشهري</span>
+              <strong>203,750 <em>ريال</em></strong>
+              <p class="muted small">التكاليف التشغيلية: ~70,000 ريال</p>
+            </div>
+            <div class="fin-card acc-yellow">
+              <span>فترة الاسترداد</span>
+              <strong>2 – 3 <em>أشهر</em></strong>
+              <p class="muted small">رأس المال التقديري: ~482,500 ريال</p>
+            </div>
+          </div>
+          <div class="adv">
+            <div>✓ تصنيع محلي بالكامل (سرعة تنفيذ)</div>
+            <div>✓ سوق جاهز للمخرجات (أسمنت، بلاستيك)</div>
+            <div>✓ بدون انبعاثات (نظام مغلق بالكامل)</div>
+            <div>✓ لا منافس في السوق المحلي</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OILS -->
+    <section id="oils" class="section accent-yellow">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">صناعة إنتاجية · قيمة عالية</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 8A5 5 0 0 0 7 8c0 2 1 3 2 4v5a3 3 0 0 0 6 0v-5c1-1 2-2 2-4Z"/></svg></i>وحدة إنتاج الزيوت العطرية</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>نباتات عطرية طازجة/مجففة</li>
+              <li>نباتات غنية بالزيوت الطيارة</li>
+              <li>محاصيل مخصصة للإنتاج</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flask">⚗️</div>
+            <b>استخلاص وتكثيف</b>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">زيوت عطرية نقية</span><i class="t" data-w="20" style="--c:var(--yellow);box-shadow:0 0 12px rgba(254,200,36,.5)"></i><span class="v">منتج فاخر</span></div>
+              <div class="bar"><span class="l">مياه نباتية (Hydrosol)</span><i class="t" data-w="50" style="--c:var(--green-light)"></i><span class="v">قيمة صناعية</span></div>
+              <div class="bar"><span class="l">بقايا عضوية</span><i class="t" data-w="30" style="--c:#558b2f"></i><span class="v">سماد</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AGRI -->
+    <section id="agri" class="section accent-greenlight">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">إنتاج كربون نشط</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-4 4-4 10 0 14 4-4 4-10 0-14ZM6 20c6 0 12-6 12-6-6 0-12 6-12 6Z"/></svg></i>وحدة نوى البلح والمخلفات الزراعية</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>نوى التمر والبلح</li>
+              <li>مخلفات النخيل</li>
+              <li>مخلفات زراعية صلبة</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame" style="color:var(--orange)">🔥</div>
+            <b>كربنة وتنشيط</b>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">كربون نشط</span><i class="t" data-w="50" style="--c:var(--green)"></i><span class="v">عالي الجودة</span></div>
+              <div class="bar"><span class="l">فحم صناعي</span><i class="t" data-w="30" style="--c:#5d4037"></i><span class="v">30%</span></div>
+              <div class="bar"><span class="l">غاز صناعي</span><i class="t" data-w="20" style="--c:#a1887f"></i><span class="v">20%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLAUGHTER -->
+    <section id="slaughter" class="section accent-orange">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">فرصة استثمارية رسمية</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 4 3-1-2 4 3 2-4 1 1 4-4-2-3 3-1-4-5-1 4-3-2-4 3 1 3-4Z"/></svg></i>وحدة مخلفات المسالخ</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>مخلفات الذبح</li>
+              <li>الدهون والشحوم</li>
+              <li>العظام وبقايا الحيوانات</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flask">♻️</div>
+            <b>معالجة عضوية</b>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">دهون صناعية</span><i class="t" data-w="35" style="--c:var(--orange)"></i><span class="v">35%</span></div>
+              <div class="bar"><span class="l">كربون</span><i class="t" data-w="25" style="--c:#444"></i><span class="v">25%</span></div>
+              <div class="bar"><span class="l">زيت صناعي</span><i class="t" data-w="25" style="--c:#ffcdd2"></i><span class="v">25%</span></div>
+              <div class="bar"><span class="l">غاز وقود</span><i class="t" data-w="15" style="--c:#ef5350"></i><span class="v">15%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E-WASTE -->
+    <section id="ewaste" class="section accent-blue">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">استخلاص معادن نفيسة</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm2 4v8h8V8H8Z"/></svg></i>وحدة المخلفات الإلكترونية</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>بوردات الحواسيب</li>
+              <li>الخوادم (Servers) التالفة</li>
+              <li>الأجهزة الإلكترونية</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame" style="color:var(--blue-light)">⚡</div>
+            <b>فصل دقيق</b>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">نحاس نقي (99.9%)</span><i class="t" data-w="60" style="--c:#b87333;box-shadow:0 0 14px rgba(184,115,51,.6)"></i><span class="v">عائد مرتفع</span></div>
+              <div class="bar"><span class="l">معادن أخرى</span><i class="t" data-w="20" style="--c:#90caf9"></i><span class="v">20%</span></div>
+              <div class="bar"><span class="l">زيوت وغاز</span><i class="t" data-w="20" style="--c:var(--blue-light)"></i><span class="v">20%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALIZED — INTRO -->
+    <section id="specialized" class="section">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">تطبيقات بيئية متقدمة · معالجة حرارية</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7l10 5 10-5Zm0 9L2 16l10 5 10-5ZM2 12l10 5 10-5"/></svg></i>منظومة ست وحدات إضافية بالمعالجة الحرارية</h2>
+        </header>
+        <p class="lead" style="text-align:center;max-width:72ch;margin:0 auto">
+          تعتمد الوحدات الست التالية على <b style="color:var(--green-light)">تقنية المعالجة الحرارية (Pyrolysis)</b>
+          لتحويل المخلفات الصلبة إلى طاقة خضراء ومنتجات صناعية ذات قيمة عالية، في نظام مغلق خالٍ من الانبعاثات.
+        </p>
+      </div>
+    </section>
+
+    <!-- WOOD -->
+    <section id="wood" class="section accent-orange">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">مخلفات خشبية · إنتاج 5 مخرجات</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 6v6c0 5 3.5 9.7 8 11 4.5-1.3 8-6 8-11V6l-8-4Zm0 4 4 2v4c0 3.4-2.1 6.6-4 7.5-1.9-.9-4-4.1-4-7.5V8l4-2Z"/></svg></i>وحدة مخلفات الخشب</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>نشارة الخشب وبقايا المناشير</li>
+              <li>الأثاث التالف والصناديق الخشبية</li>
+              <li>مخلفات البناء الخشبية</li>
+              <li>الأخشاب غير القابلة للتدوير</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">نظام مغلق · بدون انبعاثات</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">فحم غذائي</span><i class="t" data-w="30" style="--c:#3e2723"></i><span class="v">30%</span></div>
+              <div class="bar"><span class="l">كربون</span><i class="t" data-w="25" style="--c:#222"></i><span class="v">25%</span></div>
+              <div class="bar"><span class="l">غاز صناعي</span><i class="t" data-w="20" style="--c:var(--orange)"></i><span class="v">20%</span></div>
+              <div class="bar"><span class="l">ماء مقطر (خل خشبي)</span><i class="t" data-w="15" style="--c:var(--blue-light)"></i><span class="v">15%</span></div>
+              <div class="bar"><span class="l">زيت</span><i class="t" data-w="10" style="--c:#e65100"></i><span class="v">10%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLASTIC -->
+    <section id="plastic" class="section accent-bluelight">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">جميع أنواع البلاستيك · تحويل للوقود</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 2h8l2 4-2 16H8L6 6l2-4Zm1 2-1 2 1 14h6l1-14-1-2H9Z"/></svg></i>وحدة مخلفات البلاستيك</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>جميع أنواع البلاستيك (PET, PE, PP, PS)</li>
+              <li>الأغطية البلاستيكية التالفة</li>
+              <li>العبوات والأكياس البلاستيكية</li>
+              <li>المنتجات البوليمرية</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">تحلل حراري في غياب الأكسجين</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">كربون</span><i class="t" data-w="50" style="--c:#111;border:1px solid rgba(255,255,255,.2)"></i><span class="v">50%</span></div>
+              <div class="bar"><span class="l">فحم صناعي</span><i class="t" data-w="25" style="--c:#424242"></i><span class="v">25%</span></div>
+              <div class="bar"><span class="l">غاز صناعي</span><i class="t" data-w="25" style="--c:var(--blue-light)"></i><span class="v">25%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OLIVE POMACE -->
+    <section id="olive" class="section accent-greenlight">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">تفل الزيتون · غاز عالي الكثافة</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c-3 3-5 7-5 11a5 5 0 0 0 10 0c0-4-2-8-5-11Zm0 6c2 2 3 4 3 5a3 3 0 0 1-6 0c0-1 1-3 3-5Z"/></svg></i>وحدة تفل الزيتون</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>تفل الزيتون الرطب والجاف</li>
+              <li>بقايا معاصر الزيتون</li>
+              <li>أوراق وسيقان الزيتون</li>
+              <li>بذور الزيتون</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">تحلل حيوي عالي الكفاءة</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">غاز بكثافة عالية</span><i class="t" data-w="50" style="--c:var(--yellow);box-shadow:0 0 12px rgba(254,200,36,.5)"></i><span class="v">50%</span></div>
+              <div class="bar"><span class="l">كربون</span><i class="t" data-w="30" style="--c:#212121"></i><span class="v">30%</span></div>
+              <div class="bar"><span class="l">زيت صناعي</span><i class="t" data-w="20" style="--c:#33691e"></i><span class="v">20%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSTRUCTION -->
+    <section id="construction" class="section accent-orange">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">مخلفات المواقع الإنشائية</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 21V9l9-6 9 6v12H3Zm4-2h10V10.2l-5-3.3-5 3.3V19Zm3-2h4v-5h-4v5Z"/></svg></i>وحدة المخلفات الإنشائية</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>أنابيب ومواسير بلاستيك</li>
+              <li>خيام تالفة ومواد بوليمرية</li>
+              <li>عوازل حرارية ومائية</li>
+              <li>بقايا مواد البناء البلاستيكية</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">تحويل إلى وقود صناعي</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">كربون</span><i class="t" data-w="60" style="--c:#d84315"></i><span class="v">60%</span></div>
+              <div class="bar"><span class="l">وقود غاز</span><i class="t" data-w="40" style="--c:#5d4037"></i><span class="v">40%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEATHER -->
+    <section id="leather" class="section accent-yellow">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">جلود المدابغ · فحم كربوني نقي</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l2 4-4 2v10H8V9L4 7l2-4Zm2 2-1 2 3 2h4l3-2-1-2H8Z"/></svg></i>وحدة مخلفات الجلود</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>جلود المدابغ غير القابلة للتدوير</li>
+              <li>بقايا مصانع الأحذية والحقائب</li>
+              <li>المخلفات الجلدية الصناعية</li>
+              <li>الجلود المعالجة كيميائياً</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">استخلاص فحم كربوني عالي الجودة</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">فحم كربوني (نقاوة عالية)</span><i class="t" data-w="100" style="--c:#3e2723;box-shadow:0 0 12px rgba(62,39,35,.5)"></i><span class="v">منتج فاخر</span></div>
+            </div>
+            <p class="muted small" style="margin-top:12px">يُستخدم كمادة خام في صناعات الترشيح، المنظفات، والكيماويات المتقدمة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPIRED FOOD -->
+    <section id="food" class="section accent-greenlight">
+      <div class="container">
+        <header class="s-head reveal">
+          <span class="s-badge">مواد غذائية منتهية الصلاحية</span>
+          <h2><i class="s-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 10 10 10 10 0 0 0-10-10Zm0 4a6 6 0 0 1 6 6H6a6 6 0 0 1 6-6Zm-5 8h10v2H7v-2Z"/></svg></i>وحدة المواد الغذائية المنتهية</h2>
+        </header>
+        <div class="io-grid reveal">
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr in"></span>المدخلات</h3>
+            <ul class="tick-list">
+              <li>جميع أنواع الأغذية المنتهية</li>
+              <li>بقايا الأسماك والمأكولات البحرية</li>
+              <li>الخضار والفواكه الفاسدة</li>
+              <li>منتجات الألبان والدهون المنتهية</li>
+            </ul>
+          </article>
+          <article class="card proc">
+            <div class="flame">🔥</div>
+            <b>معالجة حرارية</b>
+            <p class="muted small">تحويل إلى أسمدة ودهون صناعية</p>
+          </article>
+          <article class="card">
+            <h3 class="io-title"><span class="io-arr out"></span>المخرجات</h3>
+            <div class="bars">
+              <div class="bar"><span class="l">أسمدة عضوية</span><i class="t" data-w="65" style="--c:#1b5e20"></i><span class="v">65%</span></div>
+              <div class="bar"><span class="l">دهون (صابون صناعي)</span><i class="t" data-w="35" style="--c:#f57f17"></i><span class="v">35%</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section id="conclusion" class="section">
+      <div class="container narrow center">
+        <div class="reveal">
+          <h2 class="conclusion-title">الخلاصة والقيمة المضافة</h2>
+          <p class="lead">
+            منظومة مرنة وقابلة للتوسع، تجمع بين حلول التخلص الآمن من أخطر أنواع النفايات ووحدات إنتاج صناعي عالية القيمة،
+            بما يتوافق تماماً مع رؤية المملكة 2030.
+          </p>
+          <div class="pillars">
+            <div class="pillar">
+              <div class="p-ico" style="background:rgba(0,159,69,.15);color:var(--green)">✓</div>
+              <h3>بيئة آمنة</h3>
+              <p>بدون حرق مباشر أو انبعاثات سامة</p>
+            </div>
+            <div class="pillar">
+              <div class="p-ico" style="background:rgba(254,200,36,.15);color:var(--yellow)">$</div>
+              <h3>عائد استثماري</h3>
+              <p>منتجات صناعية مطلوبة في السوق المحلي</p>
+            </div>
+            <div class="pillar">
+              <div class="p-ico" style="background:rgba(32,142,179,.15);color:var(--blue-light)">⤢</div>
+              <h3>مرونة التوسع</h3>
+              <p>تصميم معياري قابل للزيادة حسب الحاجة</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section accent-green">
+      <div class="container narrow center">
+        <div class="reveal contact-box">
+          <div class="brand big" aria-hidden="true" style="gap:14px">
+            <span class="brand-mark" style="width:58px;height:58px">
+              <svg viewBox="0 0 64 64" width="58" height="58">
+                <defs>
+                  <linearGradient id="sRingBig" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#7BBF5E"/>
+                    <stop offset=".55" stop-color="#009f45"/>
+                    <stop offset="1" stop-color="#208EB3"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="32" cy="32" r="26" fill="none" stroke="url(#sRingBig)" stroke-width="6"/>
+                <path d="M20 32a12 12 0 0 1 12-12" fill="none" stroke="#7BBF5E" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="32" cy="32" r="4" fill="#009f45"/>
+              </svg>
+            </span>
+            <span class="brand-text" style="font-size:1.45rem;align-items:flex-start">Seeneen<em style="font-size:.75rem">Green Energy.</em></span>
+          </div>
+          <h2 class="conclusion-title">تواصل معنا</h2>
+          <p class="lead">لمناقشة الفرص الاستثمارية والتفاصيل الفنية</p>
+
+          <div class="contact-list">
+            <a href="https://wa.me/966599343529" target="_blank" rel="noopener" class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--green)"><path d="M16 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-8 6h8a6 6 0 0 1 6 6v1H2v-1a6 6 0 0 1 6-6Z"/></svg>
+              <span><b>Dani Sinai</b></span>
+            </a>
+            <a href="https://wa.me/966599343529" target="_blank" rel="noopener" class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.41 1.26 4.84L2 22l5.3-1.39A9.9 9.9 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Zm5.2 14.22c-.22.61-1.28 1.17-1.77 1.22-.45.05-1 .07-1.62-.1a11.5 11.5 0 0 1-1.6-.6 11.7 11.7 0 0 1-4.52-4 5.1 5.1 0 0 1-1.08-2.75c0-1.32 1.04-1.97 1.4-2.24.2-.14.43-.18.58-.18h.5c.17 0 .4 0 .62.47.22.48.76 1.66.83 1.78.07.12.12.27.02.44-.1.17-.15.27-.3.42-.15.15-.3.33-.44.44-.15.12-.3.25-.13.5.17.24.77 1.27 1.65 2.05 1.14 1 2.1 1.32 2.37 1.47.27.15.43.12.58-.07.15-.2.67-.78.85-1.05.17-.27.35-.22.58-.13.22.1 1.43.68 1.68.8.25.12.42.17.48.27.07.1.07.6-.15 1.22Z"/></svg>
+              <span dir="ltr" style="font-weight:700">+966 599 343 529</span>
+            </a>
+            <a href="mailto:dsinai@calx.sa" class="contact-row">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="var(--blue-light)"><path d="M3 5h18v14H3Zm2 2v.5l7 5 7-5V7H5Zm14 2.2-7 5-7-5V17h14Z"/></svg>
+              <span>dsinai@calx.sa</span>
+            </a>
+          </div>
+
+          <div class="cta-stack">
+            <a href="mailto:dsinai@calx.sa" class="btn btn-primary block">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5h18v14H3Zm2 2v.5l7 5 7-5V7H5Zm14 2.2-7 5-7-5V17h14Z"/></svg>
+              أرسل بريد إلكتروني
+            </a>
+            <a href="https://wa.me/966599343529" target="_blank" rel="noopener" class="btn btn-whatsapp block">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.41 1.26 4.84L2 22l5.3-1.39A9.9 9.9 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Z"/></svg>
+              تواصل عبر واتساب
+            </a>
+          </div>
+        </div>
+      </div>
+      <footer class="footer">
+        © 2026 Seeneen · Green Energy · جميع الحقوق محفوظة
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- Floating Partnership & Investment Button -->
+  <button id="openOrder" class="fab" aria-label="طلب شراكة واستثمار">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7v4c0 5.5 3.84 10.74 10 12 6.16-1.26 10-6.5 10-12V7l-10-5Zm0 4.2 6 3v2c0 4.21-2.84 8.16-6 9.27-3.16-1.11-6-5.06-6-9.27v-2l6-3ZM9 11l2 2 4-4 1.5 1.5L11 16l-3.5-3.5L9 11Z"/></svg>
+    <span>طلب شراكة واستثمار</span>
+  </button>
+
+  <!-- Modal -->
+  <div id="orderModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="orderTitle" hidden>
+    <div class="modal-card">
+      <button class="modal-close" aria-label="إغلاق">&times;</button>
+      <div class="modal-head">
+        <div class="modal-ico">🤝</div>
+        <h2 id="orderTitle">طلب شراكة واستثمار</h2>
+        <p class="muted">نقدّر اهتمامك — سيتم تحويل طلب الشراكة مباشرة عبر واتساب</p>
+      </div>
+      <form id="orderForm" class="form" novalidate>
+        <label class="f"><span>الاسم الكريم</span><input id="orderName" type="text" required placeholder="أدخل اسمك" /></label>
+        <label class="f"><span>اسم الجهة / الشركة</span><input id="orderCompany" type="text" placeholder="اختياري" /></label>
+        <label class="f"><span>رقم الجوال</span><input id="orderPhone" type="tel" required placeholder="05xxxxxxxx" /></label>
+        <div class="f">
+          <span>مجال الاهتمام</span>
+          <div class="chips">
+            <label class="chip"><input type="checkbox" value="نفايات طبية"><span>نفايات طبية</span></label>
+            <label class="chip"><input type="checkbox" value="إطارات"><span>إطارات</span></label>
+            <label class="chip"><input type="checkbox" value="زيوت عطرية"><span>زيوت عطرية</span></label>
+            <label class="chip"><input type="checkbox" value="نوى التمر"><span>نوى التمر</span></label>
+            <label class="chip"><input type="checkbox" value="مسالخ"><span>مسالخ</span></label>
+            <label class="chip"><input type="checkbox" value="إلكترونية"><span>إلكترونية</span></label>
+            <label class="chip"><input type="checkbox" value="خشب"><span>خشب</span></label>
+            <label class="chip"><input type="checkbox" value="بلاستيك"><span>بلاستيك</span></label>
+            <label class="chip"><input type="checkbox" value="تفل زيتون"><span>تفل زيتون</span></label>
+            <label class="chip"><input type="checkbox" value="إنشائية"><span>إنشائية</span></label>
+            <label class="chip"><input type="checkbox" value="جلود"><span>جلود</span></label>
+            <label class="chip"><input type="checkbox" value="مواد غذائية"><span>مواد غذائية</span></label>
+          </div>
+        </div>
+        <label class="f"><span>تفاصيل الشراكة / الاستثمار</span><textarea id="orderNotes" rows="3" placeholder="حجم الاستثمار المتوقع، المنطقة الجغرافية، توقيت الشراكة..."></textarea></label>
+        <button type="submit" class="btn btn-primary block">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.76.46 3.41 1.26 4.84L2 22l5.3-1.39A9.9 9.9 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2Z"/></svg>
+          إرسال طلب الشراكة عبر واتساب
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>(() => {
+  'use strict';
+  const $  = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const navLinks = $('#navLinks');
+  const menuBtn  = $('#menuBtn');
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open);
+    });
+    navLinks.addEventListener('click', e => {
+      if (e.target.tagName === 'A') {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+  const pb = $('#pb');
+  const sections = $$('main section[id]');
+  const links    = $$('#navLinks a[data-target]');
+  const byId     = Object.fromEntries(links.map(a => [a.dataset.target, a]));
+  let ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const h = document.documentElement;
+      const max = h.scrollHeight - h.clientHeight;
+      if (pb) pb.style.width = Math.min(100, (h.scrollTop / max) * 100) + '%';
+      const mid = h.scrollTop + window.innerHeight * 0.35;
+      let current = sections[0]?.id;
+      for (const s of sections) {
+        if (s.offsetTop <= mid) current = s.id;
+      }
+      links.forEach(a => a.classList.toggle('active', a.dataset.target === current));
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+  const io = ('IntersectionObserver' in window)
+    ? new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { rootMargin: '0px 0px -10% 0px', threshold: 0.12 })
+    : null;
+  $$('.reveal').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  const barsIO = ('IntersectionObserver' in window)
+    ? new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            $$('.t', e.target).forEach(t => {
+              const w = t.getAttribute('data-w') || '0';
+              t.style.width = w + '%';
+            });
+            barsIO.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.25 })
+    : null;
+  $$('.bars').forEach(el => barsIO ? barsIO.observe(el) : $$('.t', el).forEach(t => t.style.width = (t.dataset.w || 0) + '%'));
+  const counterIO = ('IntersectionObserver' in window)
+    ? new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            const el = e.target;
+            const target = parseInt(el.dataset.count || '0', 10);
+            const dur = 1400;
+            const start = performance.now();
+            const step = now => {
+              const p = Math.min(1, (now - start) / dur);
+              const eased = 1 - Math.pow(1 - p, 3);
+              el.textContent = Math.round(target * eased).toLocaleString('ar-EG');
+              if (p < 1) requestAnimationFrame(step);
+            };
+            requestAnimationFrame(step);
+            counterIO.unobserve(el);
+          }
+        });
+      }, { threshold: 0.3 })
+    : null;
+  $$('[data-count]').forEach(el => counterIO ? counterIO.observe(el) : el.textContent = el.dataset.count);
+  $$('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href').slice(1);
+      const target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+      const y = target.getBoundingClientRect().top + window.scrollY - 72;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+  });
+  const modal = $('#orderModal');
+  const open  = $('#openOrder');
+  const close = modal?.querySelector('.modal-close');
+  const form  = $('#orderForm');
+  function openModal() {
+    if (!modal) return;
+    modal.hidden = false;
+    requestAnimationFrame(() => modal.setAttribute('data-open', 'true'));
+    document.body.style.overflow = 'hidden';
+    setTimeout(() => $('#orderName')?.focus(), 280);
+  }
+  function closeModal() {
+    if (!modal) return;
+    modal.setAttribute('data-open', 'false');
+    setTimeout(() => { modal.hidden = true; }, 250);
+    document.body.style.overflow = '';
+  }
+  open?.addEventListener('click', openModal);
+  close?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && modal && !modal.hidden) closeModal(); });
+  form?.addEventListener('submit', e => {
+    e.preventDefault();
+    const name    = $('#orderName').value.trim();
+    const company = $('#orderCompany').value.trim();
+    const phone   = $('#orderPhone').value.trim();
+    const notes   = $('#orderNotes').value.trim();
+    const units   = $$('.chip input:checked').map(c => c.value);
+    if (!name || !phone) {
+      alert('يرجى إدخال الاسم ورقم الجوال');
+      return;
+    }
+    const lines = [
+      '*طلب شراكة واستثمار — Seeneen · Green Energy*',
+      '',
+      `• الاسم: ${name}`,
+      company ? `• الجهة / الشركة: ${company}` : null,
+      `• الجوال: ${phone}`,
+      units.length ? `• مجال الاهتمام: ${units.join('، ')}` : null,
+      notes ? `• تفاصيل الشراكة: ${notes}` : null,
+    ].filter(Boolean);
+    const text = encodeURIComponent(lines.join('\n'));
+    window.open(`https://wa.me/966599343529?text=${text}`, '_blank', 'noopener');
+    closeModal();
+  });
+})();</script>
+</body>
+</html>
